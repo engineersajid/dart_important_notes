@@ -1,0 +1,12 @@
+
+
+# String Interpolation
+# Record -> identify to see () first brace. and it's a temporary memory holder and return multiple parameter in  a function.
+example:
+    String hello(String? name, String? designation){
+        return (name ?? "", designation ?? "");
+    }
+
+    void main(){
+        print(hello(name: "sajid", designation:"app developer"));
+    }
